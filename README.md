@@ -40,6 +40,12 @@ These run on my own machine and use a local AI model through Ollama. Nothing lea
 <tr><td width="50%" valign="top"><a href="https://212english.com/portfolio/search-helper.html"><img src="assets/search-helper.jpg" alt="search-helper" width="100%"></a><br><b>search-helper</b><br>I approve the queries, then it searches, reads and rates pages and writes an action plan with sources. Prompt-injection safe, with offline tests.<br><sub>Python · Ollama · SearXNG</sub><br><a href="https://212english.com/portfolio/search-helper.html">See how it works</a> · <a href="https://github.com/oo0speed0oo/search-helper">Code</a></td><td width="50%" valign="top"><a href="https://212english.com/portfolio/web-archive-tools.html"><img src="assets/web-archive.jpg" alt="web-archive-tools" width="100%"></a><br><b>web-archive-tools</b><br>Eight small tools for archiving articles and pulling text out of images and PDFs in Japanese and English. They resume where they stopped.<br><sub>Python · Tkinter · Tesseract</sub><br><a href="https://212english.com/portfolio/web-archive-tools.html">See how it works</a> · <a href="https://github.com/oo0speed0oo/web-archive-tools">Code</a></td></tr>
 </table>
 
+## 🔍 A browser tool for teachers
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://oo0speed0oo.github.io/classroom-text-detective/"><img src="assets/text-detective.jpg" alt="Classroom Text Detective" width="100%"></a><br><b>Classroom Text Detective</b><br>Seven small tools that help a teacher look closer at student writing: hidden characters, draft comparison, stats, garbled-text repair and a watermark lab. Runs in the browser and uploads nothing. Not an AI detector. 36 automated tests.<br><sub>JavaScript · no dependencies · GitHub Actions</sub><br><a href="https://oo0speed0oo.github.io/classroom-text-detective/">Try it live</a> · <a href="https://212english.com/portfolio/classroom-text-detective.html">See how it works</a> · <a href="https://github.com/oo0speed0oo/classroom-text-detective">Code</a></td></tr>
+</table>
+
 ## 📅 A planner for my school
 
 <table>
